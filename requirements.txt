@@ -1,0 +1,8 @@
+ultralytics
+easyocr
+opencv-python
+pillow
+numpy
+torch
+torchvision
+# Note: Install a CUDA-enabled torch wheel from https://pytorch.org/ if you want GPU support.
